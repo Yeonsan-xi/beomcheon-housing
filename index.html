@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>범천 나눔 지역주택조합 | 함께 만드는 더 큰 미래 - 방재용 부장</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Pretendard & Noto Serif KR -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans KR"', 'sans-serif'],
+                        serif: ['"Noto Serif KR"', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#162238',
+                            900: '#0E1726',
+                            950: '#090F1A',
+                        },
+                        gold: {
+                            100: '#FBF6E6',
+                            200: '#F3E5B8',
+                            400: '#E0BE53',
+                            500: '#C59B27',
+                            600: '#A6801B',
+                            700: '#856512',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-gold-500 selection:text-white pb-20 md:pb-16">
+
+    <!-- 상단 내비게이션 헤더 -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <!-- 브랜드 로고 영역 (명함 B 심볼 모티브) -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 rounded-lg bg-navy-900 border border-gold-500/60 flex items-center justify-center shadow-sm group-hover:bg-navy-800 transition">
+                    <span class="font-serif font-bold text-xl text-gold-400 leading-none">B</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-base sm:text-lg font-extrabold tracking-tight text-navy-900 leading-tight">
+                        범천 나눔 <span class="text-gold-600">지역주택조합</span>
+                    </span>
+                    <span class="text-[10px] tracking-widest text-slate-400 font-medium uppercase">Bumcheon Nanum Housing Cooperative</span>
+                </div>
+            </a>
+
+            <!-- 데스크톱 메뉴 -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+                <a href="#overview" class="hover:text-gold-600 transition">사업개요</a>
+                <a href="#location" class="hover:text-gold-600 transition">입지·개발비전</a>
+                <a href="#benefits" class="hover:text-gold-600 transition">조합원 안내</a>
+                <a href="#consult" class="hover:text-gold-600 transition">빠른상담예약</a>
+            </nav>
+
+            <!-- 우측 직통 전화 버튼 -->
+            <a href="tel:010-8694-3331" class="flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white px-3.5 py-2 sm:px-4 sm:py-2 rounded-full text-xs sm:text-sm font-bold shadow-md transition border border-gold-500/40">
+                <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                <i data-lucide="phone-call" class="w-3.5 h-3.5 text-gold-400"></i>
+                <span class="hidden sm:inline text-gold-200 font-medium">방재용 부장</span>
+                <span class="tracking-wide">010-8694-3331</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION: 첫 화면 핵심 정보 & 즉시 상담 액션 배치 -->
+    <section id="consult" class="relative bg-gradient-to-b from-slate-50 via-white to-slate-50/70 border-b border-slate-200/80 overflow-hidden">
+        <!-- 은은한 골드 라인 장식 -->
+        <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-navy-900 via-gold-500 to-navy-900"></div>
+        
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 lg:py-14">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                
+                <!-- 좌측: 슬로건 & 핵심 셀링 포인트 & 전화 연결 CTA (7컬럼) -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-100 border border-gold-500/30 text-gold-700 text-xs font-bold">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-gold-600"></i>
+                        <span>함께 만드는 더 큰 미래! · 부산진구 범천동 중심 프리미엄</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-black text-navy-900 leading-[1.2] tracking-tight">
+                        서면 생활권의 새로운 가치,<br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-600 via-gold-500 to-amber-600">범천 나눔 지역주택조합</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl">
+                        부산 도심 교통의 요충지 범천동에서 시작되는 내 집 마련의 합리적 해법! 
+                        청약통장 없이, 일반 분양 대비 합리적인 공급가로 미래가치 높은 주거 명작을 선점하세요.
+                    </p>
+
+                    <!-- 핵심 요약 뱃지 3종 (스크롤 최소화 정보 압축) -->
+                    <div class="grid grid-cols-3 gap-2.5 sm:gap-3.5 pt-1">
+                        <div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-3.5 shadow-sm">
+                            <p class="text-[11px] text-slate-400 font-semibold">프리미엄 입지</p>
+                            <p class="text-sm sm:text-base font-extrabold text-navy-900 mt-0.5">서면 직주근접</p>
+                        </div>
+                        <div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-3.5 shadow-sm">
+                            <p class="text-[11px] text-slate-400 font-semibold">쾌속 교통망</p>
+                            <p class="text-sm sm:text-base font-extrabold text-navy-900 mt-0.5">역세권·도심관문</p>
+                        </div>
+                        <div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-3.5 shadow-sm">
+                            <p class="text-[11px] text-slate-400 font-semibold">조합원 혜택</p>
+                            <p class="text-sm sm:text-base font-extrabold text-gold-600 mt-0.5">합리적 공급가</p>
+                        </div>
+                    </div>
+
+                    <!-- 담당자 직통 원클릭 전화 CTA 카드 -->
+                    <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                        <a href="tel:010-8694-3331" class="flex-1 bg-navy-900 hover:bg-navy-800 text-white rounded-xl p-4 flex items-center justify-between shadow-lg shadow-navy-900/15 border border-gold-500/40 transition group">
+                            <div class="flex items-center gap-3.5">
+                                <div class="w-11 h-11 rounded-full bg-gold-500/20 border border-gold-400/50 flex items-center justify-center text-gold-400 group-hover:scale-105 transition">
+                                    <i data-lucide="phone" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="text-xs font-semibold text-gold-400">담당자 직통 대표번호</span>
+                                        <span class="text-[11px] px-1.5 py-0.5 rounded bg-white/10 text-slate-200">방재용 부장</span>
+                                    </div>
+                                    <p class="text-xl sm:text-2xl font-black tracking-wider text-white mt-0.5">010-8694-3331</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold bg-gold-500 text-navy-950 px-3 py-1.5 rounded-lg whitespace-nowrap">
+                                바로통화
+                            </span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 우측: 첫 화면 즉시 관심고객 / 빠른 상담 신청 폼 (5컬럼) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-2xl border-2 border-gold-500/40 shadow-xl shadow-slate-200/80 p-5 sm:p-6 relative">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-3.5 mb-4">
+                            <div>
+                                <span class="text-[11px] font-bold text-gold-600 uppercase tracking-wider">VIP Priority Consultation</span>
+                                <h2 class="text-lg sm:text-xl font-extrabold text-navy-900">홍보관 방문 & 잔여세대 빠른상담</h2>
+                            </div>
+                            <div class="w-10 h-10 rounded-xl bg-gold-100 flex items-center justify-center text-gold-600">
+                                <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+
+                        <form id="quickConsultForm" class="space-y-3" onsubmit="handleConsultSubmit(event)">
+                            <div>
+                                <label for="userName" class="block text-xs font-bold text-slate-700 mb-1">성함 <span class="text-gold-600">*</span></label>
+                                <input type="text" id="userName" required placeholder="예: 홍길동" 
+                                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition">
+                            </div>
+
+                            <div>
+                                <label for="userPhone" class="block text-xs font-bold text-slate-700 mb-1">연락처 <span class="text-gold-600">*</span></label>
+                                <input type="tel" id="userPhone" required placeholder="010-0000-0000" 
+                                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition">
+                            </div>
+
+                            <div>
+                                <label for="consultType" class="block text-xs font-bold text-slate-700 mb-1">희망 상담분야</label>
+                                <select id="consultType" 
+                                    class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 transition">
+                                    <option value="조합원 가입자격 및 공급가 안내">조합원 가입자격 및 공급가 안내</option>
+                                    <option value="주택홍보관 방문 예약">주택홍보관 방문 예약</option>
+                                    <option value="평형별 동·호수 및 로열층 문의">평형별 동·호수 및 로열층 문의</option>
+                                    <option value="기타 1:1 맞춤 상담">기타 1:1 맞춤 상담</option>
+                                </select>
+                            </div>
+
+                            <div class="flex items-start gap-2 pt-1">
+                                <input type="checkbox" id="privacyAgree" required checked class="mt-0.5 rounded border-slate-300 text-gold-600 focus:ring-gold-500">
+                                <label for="privacyAgree" class="text-[11px] text-slate-500 leading-tight">
+                                    상담 안내를 위한 개인정보 수집 및 이용에 동의합니다. (상담 목적 외 사용 금지)
+                                </label>
+                            </div>
+
+                            <button type="submit" 
+                                class="w-full py-3.5 px-4 bg-gradient-to-r from-gold-600 to-gold-500 hover:from-gold-500 hover:to-gold-400 text-white font-extrabold text-sm sm:text-base rounded-xl shadow-md shadow-gold-500/25 transition flex items-center justify-center gap-2">
+                                <span>방재용 부장 1:1 무료상담 신청하기</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PROJECT OVERVIEW: 사업개요 (컴팩트 카드형 구성) -->
+    <section id="overview" class="py-10 sm:py-14 bg-white border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
+                <div>
+                    <span class="text-xs font-bold text-gold-600 tracking-widest uppercase">Project Overview</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-navy-900 mt-1">사업개요</h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500">부산 도심의 새로운 주거 기준을 제시하는 범천 나눔 지역주택조합</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                <!-- 좌측: 조감도/라이프스타일 비주얼 카드 -->
+                <div class="lg:col-span-5 relative rounded-2xl overflow-hidden bg-navy-900 min-h-[220px] flex flex-col justify-end p-6 text-white shadow-md">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80" 
+                         onerror="this.src='https://placehold.co/800x500/0E1726/D4AF37?text=BUMCHEON+NANUM+PREMIUM'"
+                         alt="범천 나눔 지역주택조합 주거 이미지" 
+                         class="absolute inset-0 w-full h-full object-cover opacity-55">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-900/50 to-transparent"></div>
+                    <div class="relative z-10">
+                        <span class="inline-block px-2.5 py-1 bg-gold-500 text-navy-950 text-[11px] font-extrabold rounded mb-2">
+                            함께 만드는 더 큰 미래!
+                        </span>
+                        <h3 class="text-xl font-bold leading-snug">도심 속 쾌적한 특화설계와<br>품격 있는 커뮤니티 단지</h3>
+                        <p class="text-xs text-slate-300 mt-1.5">실수요자 선호도가 높은 중소형 위주 혁신 평면 구성 (예정)</p>
+                    </div>
+                </div>
+
+                <!-- 우측: 핵심 사업 스펙 그리드 -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200/80 p-5 sm:p-6 flex flex-col justify-between">
+                    <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-4">
+                        <div class="border-b border-slate-200/80 pb-3">
+                            <dt class="text-xs font-bold text-gold-600">사업명</dt>
+                            <dd class="text-sm sm:text-base font-bold text-navy-900 mt-0.5">범천 나눔 지역주택조합 공동주택 신축사업</dd>
+                        </div>
+                        <div class="border-b border-slate-200/80 pb-3">
+                            <dt class="text-xs font-bold text-gold-600">사업위치</dt>
+                            <dd class="text-sm sm:text-base font-bold text-navy-900 mt-0.5">부산광역시 부산진구 범천동 일원</dd>
+                        </div>
+                        <div class="border-b border-slate-200/80 pb-3">
+                            <dt class="text-xs font-bold text-gold-600">공급타입</dt>
+                            <dd class="text-sm sm:text-base font-bold text-navy-900 mt-0.5">실수요 선호 중소형 평형대 (전용 59㎡·84㎡ 등)</dd>
+                        </div>
+                        <div class="border-b border-slate-200/80 pb-3">
+                            <dt class="text-xs font-bold text-gold-600">모집구분</dt>
+                            <dd class="text-sm sm:text-base font-bold text-navy-900 mt-0.5">지역주택조합 조합원 모집 (선착순 동·호 지정 상담)</dd>
+                        </div>
+                    </dl>
+                    
+                    <div class="mt-4 pt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-500">
+                        <span>※ 인허가 및 사업계획 승인 과정에서 일부 규모 및 설계는 변경될 수 있습니다.</span>
+                        <a href="tel:010-8694-3331" class="inline-flex items-center gap-1 font-bold text-navy-900 hover:text-gold-600 whitespace-nowrap">
+                            상세 도면·공급가 문의 <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. LOCATION & DEVELOPMENT VISION: 입지환경 및 개발비전 -->
+    <section id="location" class="py-10 sm:py-14 bg-slate-50/70 border-b border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-bold text-gold-600 tracking-widest uppercase">Location & Vision</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-navy-900 mt-1">부산의 중심, 범천동의 압도적 입지 가치</h2>
+                <p class="text-xs sm:text-sm text-slate-600 mt-2">
+                    서면 최중심 인프라와 사통팔달 광역 교통망, 도심 재생 및 개발 비전을 한 번에 누리는 핵심 입지입니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- 입지 포인트 1: 교통 -->
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:border-gold-500/60 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                        <i data-lucide="train-front" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gold-600">TRAFFIC PREMIUM</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5 mb-2">더블·트리플 역세권 쾌속교통</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        부산도시철도 1호선 범내골역·범일역 및 2호선 서면역·국제금융센터역 인접으로 부산 전역 이동이 편리한 도심 교통의 핵심입니다.
+                    </p>
+                </div>
+
+                <!-- 입지 포인트 2: 서면 인프라 -->
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:border-gold-500/60 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                        <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gold-600">LIFE INFRA</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5 mb-2">서면·문현 원스톱 생활권</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        롯데백화점 부산본점, NC백화점, 현대백화점, 이마트 트레이더스 및 서면 메디컬 스트리트 등 풍부한 쇼핑·의료·문화 인프라를 가깝게 누립니다.
+                    </p>
+                </div>
+
+                <!-- 입지 포인트 3: 미래 개발 비전 -->
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:border-gold-500/60 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                        <i data-lucide="trending-up" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gold-600">FUTURE VISION</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5 mb-2">도심 개발 및 미래가치 상승</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        범천철도차량정비단 이전 추진 및 북항 재개발, 문현금융단지(BIFC) 배후 주거지로서 향후 높은 미래가치 상승이 기대됩니다.
+                    </p>
+                </div>
+
+                <!-- 입지 포인트 4: 직주근접 및 쾌적환경 -->
+                <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:border-gold-500/60 transition">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center mb-4">
+                        <i data-lucide="trees" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gold-600">ECO & WORK-LIFE</span>
+                    <h3 class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5 mb-2">직주근접과 도심 속 힐링</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        서면·문현 업무지구 직주근접은 물론, 동천 생태하천 정비 및 부산시민공원·황령산 등 쾌적한 여가 환경을 가까이에서 누릴 수 있습니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. COOPERATIVE BENEFITS & SYSTEM GUIDE: 조합원 혜택 및 안내 -->
+    <section id="benefits" class="py-10 sm:py-14 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- 좌측: 왜 지역주택조합인가? 4대 핵심 장점 -->
+                <div class="lg:col-span-7 space-y-4">
+                    <div>
+                        <span class="text-xs font-bold text-gold-600 tracking-widest uppercase">Cooperative System</span>
+                        <h2 class="text-2xl sm:text-3xl font-black text-navy-900 mt-1">범천 나눔 지역주택조합만의 특별함</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div class="flex items-center gap-2 font-extrabold text-navy-900 text-sm sm:text-base">
+                                <span class="w-6 h-6 rounded-full bg-gold-500 text-white text-xs flex items-center justify-center font-bold">1</span>
+                                <span>청약통장 불필요</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                청약 경쟁 및 가점과 무관하게 일정 자격 요건만 충족하면 내 집 마련의 기회를 잡을 수 있습니다.
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div class="flex items-center gap-2 font-extrabold text-navy-900 text-sm sm:text-base">
+                                <span class="w-6 h-6 rounded-full bg-gold-500 text-white text-xs flex items-center justify-center font-bold">2</span>
+                                <span>합리적인 공급가격</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                시행사 이윤 및 금융비용 절감을 통해 인근 일반 분양 아파트 대비 합리적인 가격 경쟁력을 갖췄습니다.
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div class="flex items-center gap-2 font-extrabold text-navy-900 text-sm sm:text-base">
+                                <span class="w-6 h-6 rounded-full bg-gold-500 text-white text-xs flex items-center justify-center font-bold">3</span>
+                                <span>선착순 동·호수 선택</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                일반 분양의 무작위 추첨 방식과 달리, 빠른 상담과 가입을 통해 선호하는 로열 동·호수 선점이 유리합니다.
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                            <div class="flex items-center gap-2 font-extrabold text-navy-900 text-sm sm:text-base">
+                                <span class="w-6 h-6 rounded-full bg-gold-500 text-white text-xs flex items-center justify-center font-bold">4</span>
+                                <span>투명한 자금 관리</span>
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                                공신력 있는 신탁사를 통한 투명한 자금 관리 시스템으로 조합원의 소중한 자산을 안전하게 보호합니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 우측: 조합원 가입 자격 요약 박스 -->
+                <div class="lg:col-span-5 bg-navy-900 text-white rounded-2xl p-6 sm:p-7 border border-gold-500/40 shadow-lg">
+                    <div class="flex items-center gap-2.5 mb-4">
+                        <i data-lucide="shield-check" class="w-6 h-6 text-gold-400"></i>
+                        <h3 class="text-lg sm:text-xl font-extrabold">조합원 가입 자격 안내</h3>
+                    </div>
+                    <ul class="space-y-3 text-xs sm:text-sm text-slate-200">
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-white">거주 요건:</strong> 조합설립인가 신청일 기준 부산·울산·경남 지역 6개월 이상 계속 거주자</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-white">세대주 요건:</strong> 조합설립인가 신청일로부터 입주 가능일까지 세대주 자격 유지</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-400 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-white">주택 소유 요건:</strong> 세대주를 포함한 세대원 전원이 무주택이거나, 전용면적 85㎡ 이하 1주택 소유 세대</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-6 pt-5 border-t border-white/15 flex items-center justify-between gap-3">
+                        <div>
+                            <p class="text-[11px] text-gold-300">내 자격요건 1분 무료 확인</p>
+                            <p class="text-base font-extrabold text-white">방재용 부장 직통상담</p>
+                        </div>
+                        <a href="tel:010-8694-3331" class="px-4 py-2.5 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-xs sm:text-sm rounded-xl transition whitespace-nowrap">
+                            010-8694-3331
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOOTER & REAL ESTATE DISCLAIMER: 푸터 및 법적 고지 -->
+    <footer class="bg-slate-900 text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                <div>
+                    <p class="text-base sm:text-lg font-extrabold text-white">
+                        범천 나눔 지역주택조합 <span class="text-gold-400 text-sm font-semibold ml-1">| 함께 만드는 더 큰 미래!</span>
+                    </p>
+                    <p class="text-xs text-slate-400 mt-1">현장 위치: 부산광역시 부산진구 범천동 일원 · 주택홍보관 방문 사전예약제 운영</p>
+                </div>
+                <div class="text-left sm:text-right">
+                    <p class="text-xs text-gold-400 font-bold">조합원 가입 및 분양 총괄 상담</p>
+                    <a href="tel:010-8694-3331" class="text-xl font-black text-white hover:text-gold-400 transition">
+                        방재용 부장 010-8694-3331
+                    </a>
+                </div>
+            </div>
+
+            <!-- 부동산 법적 면책 고지문 (필수 표기) -->
+            <div class="text-[11px] sm:text-xs text-slate-500 leading-relaxed space-y-1.5">
+                <p>※ 본 홈페이지에 사용된 이미지, 일러스트, CG 및 개발계획 관련 내용은 소비자의 이해를 돕기 위해 제작된 것으로, 실제 시공 및 인허가 과정, 관계기관의 계획 변경에 따라 달라질 수 있습니다.</p>
+                <p>※ 본 사업은 지역주택조합 사업으로, 조합설립인가 및 사업계획승인 등 행정절차 진행 과정에서 일부 세대수, 면적, 평면, 배치 등이 변경될 수 있으며, 세부 사항은 주택홍보관 방문 및 담당자 상담을 통해 반드시 확인하시기 바랍니다.</p>
+                <p class="pt-2 text-slate-600">© 범천 나눔 지역주택조합. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY BOTTOM CTA BAR: 모바일 & 데스크톱 하단 고정 빠른 상담 바 -->
+    <div class="fixed bottom-0 inset-x-0 z-50 bg-navy-950/95 backdrop-blur-md border-t border-gold-500/40 shadow-2xl">
+        <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
+            <!-- 좌측 담당자 정보 -->
+            <div class="flex items-center gap-2.5 min-w-0">
+                <div class="w-9 h-9 rounded-full bg-gold-500/20 border border-gold-400/50 flex items-center justify-center text-gold-400 shrink-0">
+                    <i data-lucide="user-check" class="w-4 h-4"></i>
+                </div>
+                <div class="truncate">
+                    <p class="text-[11px] text-gold-400 font-bold leading-none">범천 나눔 지역주택조합</p>
+                    <p class="text-xs sm:text-sm font-extrabold text-white truncate mt-1">
+                        방재용 부장 <span class="text-gold-300 font-bold ml-1">010-8694-3331</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- 우측 즉시 실행 버튼 그룹 -->
+            <div class="flex items-center gap-2 shrink-0">
+                <a href="#consult" class="px-3 py-2.5 sm:px-4 sm:py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/15 transition">
+                    상담예약
+                </a>
+                <a href="tel:010-8694-3331" class="px-3.5 py-2.5 sm:px-5 sm:py-2.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-400 hover:from-gold-400 hover:to-gold-300 text-navy-950 text-xs sm:text-sm font-black shadow-lg flex items-center gap-1.5 transition">
+                    <i data-lucide="phone-call" class="w-4 h-4"></i>
+                    <span>전화상담 연결</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 커스텀 안내 모달 (alert 대체용) -->
+    <div id="customModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/70 backdrop-blur-xs p-4">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 border border-gold-500/40 shadow-2xl text-center space-y-4 transform transition-all">
+            <div class="w-12 h-12 rounded-full bg-gold-100 text-gold-600 mx-auto flex items-center justify-center">
+                <i data-lucide="check-circle" class="w-7 h-7"></i>
+            </div>
+            <div>
+                <h3 class="text-lg font-extrabold text-navy-900">상담 신청이 접수되었습니다</h3>
+                <p id="modalMessage" class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                    고객님의 소중한 상담 요청이 접수되었습니다.<br>
+                    <strong>방재용 부장</strong>이 확인 후 신속하게 연락드리겠습니다.
+                </p>
+            </div>
+            <div class="pt-1 flex flex-col gap-2">
+                <a href="tel:010-8694-3331" class="w-full py-2.5 rounded-xl bg-navy-900 text-gold-400 font-bold text-xs sm:text-sm hover:bg-navy-800 transition">
+                    급하신 경우 바로 전화하기 (010-8694-3331)
+                </a>
+                <button type="button" onclick="closeModal()" class="w-full py-2.5 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs sm:text-sm hover:bg-slate-200 transition">
+                    확인
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Lucide 아이콘 초기화
+        lucide.createInterface ? lucide.createInterface() : lucide.createIcons();
+
+        // 전화번호 자동 하이픈 포맷팅
+        const phoneInput = document.getElementById('userPhone');
+        phoneInput.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/[^0-9]/g, '');
+            if (value.length > 3 && value.length <= 7) {
+                value = value.slice(0, 3) + '-' + value.slice(3);
+            } else if (value.length > 7) {
+                value = value.slice(0, 3) + '-' + value.slice(3, 7) + '-' + value.slice(7, 11);
+            }
+            e.target.value = value;
+        });
+
+        // 간편 상담 폼 제출 처리 (alert 없이 커스텀 모달 표시)
+        function handleConsultSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('userName').value.trim();
+            const phone = document.getElementById('userPhone').value.trim();
+            const type = document.getElementById('consultType').value;
+
+            const modalMessage = document.getElementById('modalMessage');
+            modalMessage.innerHTML = `
+                <span class="font-bold text-navy-900">${name}</span>님 (${phone})의<br>
+                <span class="text-gold-600 font-semibold">[${type}]</span> 문의가 정상 접수되었습니다.<br>
+                담당자 <strong>방재용 부장</strong>이 빠르게 연락드리겠습니다.
+            `;
+
+            const modal = document.getElementById('customModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            event.target.reset();
+        }
+
+        // 모달 닫기
+        function closeModal() {
+            const modal = document.getElementById('customModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    </script>
+</body>
+</html>
